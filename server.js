@@ -2,7 +2,7 @@ const express=require('express'),multer=require('multer'),http=require('http'),c
 const {check}=require('./answers');
 const app=express(),server=http.createServer(app),io=require('socket.io')(server);
 const rooms=new Map(), id=()=>crypto.randomBytes(8).toString('hex');
-const upload=multer({storage:multer.memoryStorage(),limits:{fileSize:8e6,files:1}});
+const upload=multer({storage:multer.memoryStorage(),limits:{fileSize:20e6,files:1}});
 app.use(express.static(__dirname+'/public'));
 
 // Remove as etiquetas ID3, que carregam título, artista e capa
