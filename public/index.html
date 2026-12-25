@@ -1,0 +1,7 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Aurora Quest</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body>
+<header><i class="mark"></i>Aurora Quest</header><p id="msg" role="status"></p><main id="app"></main>
+<aside id="add" hidden><details><summary>Enviar música</summary><form id="song">
+<input name="title" placeholder="Nome da música" required><input name="artist" placeholder="Autor" required><input name="audio" type="file" accept=".mp3" required><button>Enviar música</button>
+</form><ul id="mine"></ul></details></aside>
+<script src="/socket.io/socket.io.js"></script><script src="app.js"></script></body></html>
